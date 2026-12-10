@@ -33,6 +33,8 @@ potential gain and portfolio value.
   - Max Price from date = highest close from the current date to the end of the year
   - Potential Gain (%) = (Max Price - Close) / Close, used to find the best single trade
   - Portfolio Value = Shares bought x Close + Cash balance
+  <img width="1293" height="245" alt="image" src="https://github.com/user-attachments/assets/51001419-2994-4d76-a289-d4abba26b990" />
+  
 ## Key findings
 
 ### 1. Price vs volume
@@ -86,12 +88,5 @@ was possible rather than what was achievable.
 in hindsight. It illustrates the cost of mistimed trades as much as the potential of well-timed
 ones.
 
-## Excel skills demonstrated
-- Combo charts with a secondary axis (price vs volume, market cap vs shares)
-- OHLC (stock) chart with highlighted high and low
-- Line chart with marker series for buy and sell points
-- Chart annotation, colour-matched axes, trendlines and label spacing for readability
-- Calculated columns and formulas supporting the portfolio analysis 
 
-  <img width="1293" height="245" alt="image" src="https://github.com/user-attachments/assets/51001419-2994-4d76-a289-d4abba26b990" />
 
