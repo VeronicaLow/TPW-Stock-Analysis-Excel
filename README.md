@@ -17,7 +17,7 @@ potential gain and portfolio value.
   of $28.35 on 14 August 2025.
 - **Trading volume tended to be highest around sharp price drops.** The largest spike was
   10.1 million shares on 12 February 2026, when the close was $7.64.
-- **Timing dominated the outcome.** Over the year, $1,000 held from start to finish fell to
+- Over the year, $1,000 held from start to finish fell to
   $296.20 (-70.38%). In hindsight, one well-timed trade would have returned +36.58% and four
   well-timed trades +152.74%. These scenarios used knowledge of the future and are not achievable
   in practice.
