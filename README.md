@@ -91,7 +91,7 @@ ones.
 - OHLC (stock) chart with highlighted high and low
 - Line chart with marker series for buy and sell points
 - Chart annotation, colour-matched axes, trendlines and label spacing for readability
-- Calculated columns and formulas supporting the portfolio analysis (Index
+- Calculated columns and formulas supporting the portfolio analysis 
 
   <img width="1293" height="245" alt="image" src="https://github.com/user-attachments/assets/51001419-2994-4d76-a289-d4abba26b990" />
 
