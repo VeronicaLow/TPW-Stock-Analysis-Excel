@@ -5,6 +5,9 @@ covering share price, trading volume, market capitalisation and three $1,000 inv
 
 **Tools:** Microsoft Excel (combo charts, OHLC chart, calculated columns, annotation)
 
+## Lets connect:
+[Go to my LinkedIn](https://www.linkedin.com/in/veronica-low-4a4b931bb/)
+
 ## About this project
 
 I took 254 trading days of daily price and volume data and produced
